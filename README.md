@@ -16,7 +16,7 @@ A robust, synthesizable 4-bit Arithmetic Logic Unit (ALU) designed in Verilog HD
 |:---|:---|:---|:---|
 | `3'b000` | `ADD` | Addition ($Y = A + B$) | Carry, Zero, Overflow |
 | `3'b001` | `SUB` | Subtraction ($Y = A - B$) | Carry, Zero, Overflow |
-| `3'b010` | `AND` | Bitwise Logical AND ($Y = A \& B$) | Zero |
+| `3'b010` | `AND` | Bitwise Logical AND ($Y = A \* B$) | Zero |
 | `3'b011` | `OR`  | Bitwise Logical OR ($Y = A \| B$) | Zero |
 | `3'b100` | `XOR` | Bitwise Logical XOR ($Y = A \oplus B$) | Zero |
 | `3'b101` | `NOT` | Bitwise Inversion of A ($Y = \sim A$) | Zero |
@@ -24,9 +24,3 @@ A robust, synthesizable 4-bit Arithmetic Logic Unit (ALU) designed in Verilog HD
 | `3'b111` | `SRL` | Logical Shift Right ($Y = A \gg 1$) | Zero |
 
 ---
-
-## File Structure
-```text
-├── alu.v           # Top-Level Synthesizable RTL Verilog Module
-├── alu_tb.v        # Testbench Module with diverse edge-case stimuli
-└── README.md       # Project Documentation
